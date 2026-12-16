@@ -7,6 +7,9 @@
 
 Official repository and reference implementation for **"Multi-Modal Deep Autoencoder for Flow-Based Intrusion Detection"** (*ICACSDF 2026*, Paper ID 828), by Bhargav Kundu, Dibyendu Mahapatra, Anurag Agasty, Priyanka Roy, and Amrendra Nath Tripathi (KIIT University Bhubaneswar).
 
+* **Paper (PDF):** [Multi_Modal_Deep_Autoencoder_for_Flow_Based_Intrusion_Detection_Final___Copy_.pdf](docs/Multi_Modal_Deep_Autoencoder_for_Flow_Based_Intrusion_Detection_Final___Copy_.pdf)
+* **Presentation Slides (PPTX):** [ICACSDF828_ICGU_7slide.pptx](docs/ICACSDF828_ICGU_7slide.pptx)
+
 ---
 
 ## Overview
@@ -82,7 +85,7 @@ Evaluated across the **CICIDS2017** benchmark (~2.5M flow records across 5 days 
 
 ```text
 multimodal-ae-ids/
-├── docs/               # Place paper preprint PDF & presentation slides here
+├── docs/               # Research paper PDF & ICACSDF 2026 presentation slides
 ├── src/
 │   ├── config.py       # Architecture & training hyperparameters (Table IV)
 │   ├── preprocess.py   # Median imputation, stratified split, train-only z-score, clipping, T=10 windows
